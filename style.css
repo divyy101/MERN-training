@@ -1,0 +1,108 @@
+*{margin: 0; padding: 0; }
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: navy;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: darkblue;
+    font-size: 2rem;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: gray;
+    font-size: 1.5rem;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: darkgray;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+header {
+    background-color: blue;
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+}
+
+section {
+    padding: 20px;
+    margin: 20px;
+}
+
+.cardproject {
+    border: 2px solid black;
+    padding: 15px;
+    margin: 15px 0;
+    background-color: lightblue;
+    display: inline-block;
+}
+
+.container {
+    background-color: red;
+    display: flex;
+    padding: 20px;
+    gap: 10px;
+}
+
+.row-container {
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.col-container {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    height: 200px;
+}
+
+.child {
+    background-color: blue;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    width: 30%;
+    margin-right: 2%;
+}
+
+form {
+    max-width: 400px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid black;
+    margin-top: 20px;
+    cursor: pointer;
+}

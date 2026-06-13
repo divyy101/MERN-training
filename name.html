@@ -1,0 +1,65 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>Show Name</title>
+        <script>
+            function message() {
+                alert("Hello, World!");
+            }
+
+            const buttonclick = () => {
+                document.getElementById("dateandtime").innerHTML = "Time is: " + new Date();
+            };
+
+            const showname = () => {
+                const myname = String(document.getElementById("nameInput").value);
+                document.getElementById("nameOutput").innerHTML = "My name is: " + myname;
+
+            };
+            const sum = () => {
+                const num1 = Number(document.getElementById("num1").value);
+                const num2 = Number(document.getElementById("num2").value);
+                document.getElementById("num3").innerHTML = "Sum is: " + (num1 + num2);
+            }
+            const diff = () => {
+                const num1 = Number(document.getElementById("num1").value);
+                const num2 = Number(document.getElementById("num2").value);
+                document.getElementById("num4").innerHTML = "Difference is: " + (num1 - num2);
+            }
+            const mul = () => {
+                const num1 = Number(document.getElementById("num1").value);
+                const num2 = Number(document.getElementById("num2").value);
+                document.getElementById("num5").innerHTML = "Product is: " + (num1 * num2);
+            }
+            const div = () => {
+                const num1 = Number(document.getElementById("num1").value);
+                const num2 = Number(document.getElementById("num2").value);
+                document.getElementById("num6").innerHTML = "Quotient is: " + (num1 / num2);
+            }
+        </script>
+    </head>
+    <body>
+        <input type="text" id="nameInput" >
+        <input type="number" id="num1" placeholder="Enter first">
+         <input type="number" id="num2" placeholder="Enter secod">
+        
+        <p id="nameOutput"></p>
+
+        <button onmouseover="message()">Hover me</button>
+        <button ondblclick="message()">Double-click me</button>
+        <button onclick="message()">Click me</button>
+        <button onclick="buttonclick()">Date and time</button>
+        <button onclick="showname()">Show Name</button>
+
+        <p id="dateandtime" style="color:blue;"></p>
+        <button onclick="sum()">Sum</button>
+<p id="num3">   </p>
+<button onclick="diff()">Difference</button>
+<p id="num4">   </p>
+<button onclick="mul()">Product</button>
+<p id="num5">   </p>
+<button onclick="div()">Quotient</button>
+<p id="num6">   </p>
+    </body>
+</html>

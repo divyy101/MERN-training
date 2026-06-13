@@ -1,0 +1,41 @@
+.container {
+    background-color: red;
+    display: grid;
+    grid-template-rows:1fr 2fr 1fr ;
+height: 900px;
+   width: 900px;
+   
+}
+
+.child1{
+
+    background-color: aqua;
+   width: 50px;
+}
+.child2{
+
+    background-color:greenyellow;
+   width: 50px;
+}
+.child3{
+
+    background-color:blue;
+   width: 50px;
+}
+.child3{
+
+    background-color:blue;
+   widtht: 50px;
+}.child4{
+
+    background-color:blue;
+   width: 50px;
+}.child5{
+
+    background-color:gray;
+   width: 50px;
+}.child6{
+
+    background-color:blue;
+   width: 50px;
+}

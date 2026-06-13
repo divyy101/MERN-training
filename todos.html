@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Show Todos</title>
+
+    <script>
+        function addTodo() {
+            const todo =  String(document.getElementById("todoInput").value)
+
+            if (todo === "") {
+                alert("Please enter a todo");
+            } else {
+                const list = document.createElement("li");
+
+                list.innerHTML = `
+                    <span>${todo}</span>
+                    <button onclick="deleteTodo(this)">Delete</button>
+                    <button onclick="updateTodo(this)">Update</button>
+                `;
+
+                document.getElementById("todoList").appendChild(list);
+                document.getElementById("todoInput").value = "";
+            }
+        }
+
+        function deleteTodo(button) {
+            button.parentElement.remove();
+        }
+
+        function updateTodo(button) {
+    document.querySelector("span").innerHTML = prompt("Enter new todo");
+}
+        
+    </script>
+</head>
+
+<body>
+    <input type="text" id="todoInput">
+    <button onclick="addTodo()">Add Todo</button>
+
+    <ul id="todoList"></ul>
+</body>
+</html>
